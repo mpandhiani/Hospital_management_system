@@ -20,6 +20,6 @@ The project demonstrates the use of Object-Oriented Programming (OOP), Data Stru
 - File Handling (JSON)
 - CRUD Operations
 ## Files
-- main.py` → Main program
-- patients.json` → Patient data storage
-- doctors.json` → Doctor data storage
+- main.py → Main program
+- patients.json → Patient data storage
+- doctors.json → Doctor data storage
