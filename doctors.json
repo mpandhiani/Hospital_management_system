@@ -1,0 +1,14 @@
+[
+    {
+        "did": "D1",
+        "name": "Inam",
+        "specialization": "cardiologist",
+        "timing": "9 am to 12 pm"
+    },
+    {
+        "did": "D2",
+        "name": "Parvez",
+        "specialization": "neurologist",
+        "timing": "10 am to 1 pm"
+    }
+]

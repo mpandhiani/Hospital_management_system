@@ -1,0 +1,18 @@
+[
+    {
+        "pid": "P1",
+        "name": "ShahMuttaqi",
+        "age": "20",
+        "disease": "Accident",
+        "bill": 0,
+        "charges": []
+    },
+    {
+        "pid": "P2",
+        "name": "Mohsin",
+        "age": "21",
+        "disease": "Maleria",
+        "bill": 0,
+        "charges": []
+    }
+]
